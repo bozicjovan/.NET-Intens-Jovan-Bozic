@@ -1,6 +1,13 @@
-﻿namespace Jovan_Bozic_Solution
+﻿using System;
+
+namespace Jovan_Bozic_Solution
 {
     public class CandidateDTO
     {
+        public int Id { get; set; }
+        public string FullName { get; set; }
+        public DateTime BirthDate { get; set; }
+        public string ContactNumber { get; set; }
+        public string Email { get; set; }
     }
 }

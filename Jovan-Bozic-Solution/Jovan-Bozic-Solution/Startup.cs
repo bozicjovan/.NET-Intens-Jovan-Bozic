@@ -34,6 +34,9 @@ namespace Jovan_Bozic_Solution
             });
             services.AddDbContext<SelectionDbContext>(options =>
                 options.UseNpgsql(Configuration.GetConnectionString("DefaultConnection")));
+
+            services.AddScoped<ICandidateService, CandidateService>();
+            services.AddScoped<ISkillService, SkillService>();
         }
 
         // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.

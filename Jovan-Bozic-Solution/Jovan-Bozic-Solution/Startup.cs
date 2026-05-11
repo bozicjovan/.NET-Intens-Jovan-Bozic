@@ -37,6 +37,9 @@ namespace Jovan_Bozic_Solution
 
             services.AddScoped<ICandidateService, CandidateService>();
             services.AddScoped<ISkillService, SkillService>();
+
+            services.AddScoped<ICandidateRepository, CandidateRepository>();
+            services.AddScoped<ISkillRepository, SkillRepository>();
         }
 
         // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.

@@ -4,10 +4,10 @@ namespace Jovan_Bozic_Solution
 {
     public interface ISkillRepository
     {
-        List<Skill> GetAllSkills();
-        Skill GetSkillById(int id);
-        void AddSkill(Skill skill);
-        void UpdateSkill(int id, Skill skill);
-        void DeleteSkill(int id);
+        List<Skill> GetAll();
+        Skill GetById(int id);
+        Skill Create(Skill skill);
+        Skill Update(int id, Skill skill);
+        void Delete(int id);
     }
 }

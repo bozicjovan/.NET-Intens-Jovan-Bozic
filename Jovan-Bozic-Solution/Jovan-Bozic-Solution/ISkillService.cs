@@ -4,10 +4,10 @@ namespace Jovan_Bozic_Solution
 {
     public interface ISkillService
     {
-        List<SkillDTO> GetAllSkills();
-        SkillDTO GetSkillById(int id);
-        void AddSkill(SkillDTO skill);
-        void UpdateSkill(int id, SkillDTO skill);
-        void DeleteSkill(int id);
+        List<SkillDTO> GetAll();
+        SkillDTO GetById(int id);
+        SkillDTO Create(SkillDTO skill);
+        SkillDTO Update(int id, SkillDTO skill);
+        void Delete(int id);
     }
 }

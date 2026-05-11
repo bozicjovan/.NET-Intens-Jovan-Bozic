@@ -4,10 +4,10 @@ namespace Jovan_Bozic_Solution
 {
     public interface ICandidateService
     {
-        List<CandidateDTO> GetAllCandidates();
-        CandidateDTO GetCandidateById(int id);
-        void AddCandidate(CandidateDTO candidate);
-        void UpdateCandidate(int id, CandidateDTO candidate);
-        void DeleteCandidate(int id);
+        List<CandidateDTO> GetAll();
+        CandidateDTO GetById(int id);
+        CandidateDTO Create(CandidateDTO candidate);
+        CandidateDTO Update(int id, CandidateDTO candidate);
+        void Delete(int id);
     }
 }

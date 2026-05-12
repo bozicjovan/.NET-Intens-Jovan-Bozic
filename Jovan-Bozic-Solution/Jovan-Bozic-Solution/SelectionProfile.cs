@@ -1,4 +1,6 @@
 ﻿using AutoMapper;
+using Jovan_Bozic_Solution.Domain;
+using Jovan_Bozic_Solution.DTOs;
 
 namespace Jovan_Bozic_Solution
 {

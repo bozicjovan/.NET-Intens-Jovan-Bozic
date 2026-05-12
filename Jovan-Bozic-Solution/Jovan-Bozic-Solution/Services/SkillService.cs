@@ -1,7 +1,11 @@
 ﻿using AutoMapper;
+using Jovan_Bozic_Solution.Domain;
+using Jovan_Bozic_Solution.DTOs;
+using Jovan_Bozic_Solution.RepositoryInterfaces;
+using Jovan_Bozic_Solution.ServiceInterfaces;
 using System.Collections.Generic;
 
-namespace Jovan_Bozic_Solution
+namespace Jovan_Bozic_Solution.Services
 {
     public class SkillService : ISkillService
     {

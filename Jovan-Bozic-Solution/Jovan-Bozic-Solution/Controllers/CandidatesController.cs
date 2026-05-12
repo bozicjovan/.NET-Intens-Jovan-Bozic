@@ -1,4 +1,6 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Jovan_Bozic_Solution.DTOs;
+using Jovan_Bozic_Solution.ServiceInterfaces;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using System.Collections.Generic;
 
@@ -54,6 +56,37 @@ namespace Jovan_Bozic_Solution.Controllers
         {
             _candidateService.Delete(id);
             return Ok();
+        }
+
+        [HttpPost("{candidateId}/skills/{skillId}")]
+        public IActionResult AddSkillToCandidate(int candidateId, int skillId)
+        {
+            if (_candidateService.AddSkillToCandidate(candidateId, skillId))
+            {
+                return Ok();
+            }
+            return NotFound();
+        }
+
+        [HttpDelete("{candidateId}/skills/{skillId}")]
+        public IActionResult RemoveSkillFromCandidate(int candidateId, int skillId)
+        {
+            if (_candidateService.RemoveSkillFromCandidate(candidateId, skillId))
+            {
+                return Ok();
+            }
+            return NotFound();
+        }
+
+        [HttpGet("search")]
+        public ActionResult<CandidateDTO> GetCandidateByFullNameOrSkill([FromQuery] string fullName, [FromQuery] int skillId)
+        {
+            var candidate = _candidateService.GetCandidateByFullNameOrSkill(fullName, skillId);
+            if (candidate == null)
+            {
+                return NotFound();
+            }
+            return Ok(candidate);
         }
     }
 }

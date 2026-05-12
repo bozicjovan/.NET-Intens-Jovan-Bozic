@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Jovan_Bozic_Solution.Domain;
+using Microsoft.EntityFrameworkCore;
 
 namespace Jovan_Bozic_Solution
 {

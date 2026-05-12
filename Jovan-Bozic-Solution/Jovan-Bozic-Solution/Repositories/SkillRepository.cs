@@ -1,8 +1,10 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Jovan_Bozic_Solution.Domain;
+using Jovan_Bozic_Solution.RepositoryInterfaces;
+using Microsoft.EntityFrameworkCore;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Jovan_Bozic_Solution
+namespace Jovan_Bozic_Solution.Repositories
 {
     public class SkillRepository : ISkillRepository
     {

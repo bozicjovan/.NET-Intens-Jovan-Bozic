@@ -1,4 +1,4 @@
-﻿namespace Jovan_Bozic_Solution
+﻿namespace Jovan_Bozic_Solution.Domain
 {
     public class Skill
     {

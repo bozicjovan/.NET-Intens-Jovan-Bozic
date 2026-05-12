@@ -1,3 +1,7 @@
+using Jovan_Bozic_Solution.Repositories;
+using Jovan_Bozic_Solution.RepositoryInterfaces;
+using Jovan_Bozic_Solution.ServiceInterfaces;
+using Jovan_Bozic_Solution.Services;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc;
@@ -34,6 +38,8 @@ namespace Jovan_Bozic_Solution
             });
             services.AddDbContext<SelectionDbContext>(options =>
                 options.UseNpgsql(Configuration.GetConnectionString("DefaultConnection")));
+
+            services.AddAutoMapper(typeof(SelectionProfile).Assembly);
 
             services.AddScoped<ICandidateService, CandidateService>();
             services.AddScoped<ISkillService, SkillService>();

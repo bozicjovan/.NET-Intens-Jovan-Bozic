@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Jovan_Bozic_Solution
+namespace Jovan_Bozic_Solution.DTOs
 {
     public class CandidateDTO
     {

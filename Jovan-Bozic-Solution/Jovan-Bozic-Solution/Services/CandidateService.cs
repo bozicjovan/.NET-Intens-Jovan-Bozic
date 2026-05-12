@@ -1,7 +1,11 @@
 ﻿using AutoMapper;
+using Jovan_Bozic_Solution.Domain;
+using Jovan_Bozic_Solution.DTOs;
+using Jovan_Bozic_Solution.RepositoryInterfaces;
+using Jovan_Bozic_Solution.ServiceInterfaces;
 using System.Collections.Generic;
 
-namespace Jovan_Bozic_Solution
+namespace Jovan_Bozic_Solution.Services
 {
     public class CandidateService : ICandidateService
     {
@@ -40,6 +44,22 @@ namespace Jovan_Bozic_Solution
         public CandidateDTO Update(int id, CandidateDTO candidate)
         {
             var result = _candidateRepository.Update(id, _mapper.Map<Candidate>(candidate));
+            return _mapper.Map<CandidateDTO>(result);
+        }
+
+        public bool AddSkillToCandidate(int candidateId, int skillId)
+        {
+            return _candidateRepository.AddSkillToCandidate(candidateId, skillId);
+        }
+
+        public bool RemoveSkillFromCandidate(int candidateId, int skillId)
+        {
+            return _candidateRepository.RemoveSkillFromCandidate(candidateId, skillId);
+        }
+
+        public CandidateDTO GetCandidateByFullNameOrSkill(string fullName, int skillId)
+        {
+            var result = _candidateRepository.GetCandidateByFullNameOrSkill(fullName, skillId);
             return _mapper.Map<CandidateDTO>(result);
         }
     }

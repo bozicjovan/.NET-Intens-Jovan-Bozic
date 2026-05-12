@@ -1,6 +1,7 @@
 ﻿using System.Collections.Generic;
+using Jovan_Bozic_Solution.DTOs;
 
-namespace Jovan_Bozic_Solution
+namespace Jovan_Bozic_Solution.ServiceInterfaces
 {
     public interface ISkillService
     {
